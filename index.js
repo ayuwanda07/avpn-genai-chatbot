@@ -61,6 +61,26 @@ app.post('/generate-from-file', upload.single('file'), async (req, res) =>{
 
 });
 
+app.post("/generate-from-document", upload.single("document"), async (req, res) => {
+    try {
+        const { prompt } = req.body;
+        const base64Document = req.file.buffer.toString("base64");
+
+        const response = await ai.models.generateContent({
+            model,
+            contents: [
+                { text: prompt ?? "Tolong buat ringkasan dari dokumen berikut" , type: "text"},
+                {inlineData: { data: base64Document, mimeType: req.file.mimetype}}
+            ],
+        });
+        res.status(200).json({result: response.text});
+
+    } catch (error) {
+        console.log(error);
+        res.status(500).json({message: error.message}); 
+    }
+} );
+
 const PORT = 3000;
 
 app.listen(PORT, () => console.log('Server ready on http://localhost:${PORT}'));
