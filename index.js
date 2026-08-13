@@ -81,6 +81,26 @@ app.post("/generate-from-document", upload.single("document"), async (req, res) 
     }
 } );
 
+app.post("/generate-from-audio", upload.single("audio"), async (req, res)=> {
+    try {
+        const { prompt } = req.body;
+        const base64Audio = req.file.buffer.toString("base64");
+        
+        const response = await ai.models.generateContent({
+            model,
+            contents: [
+                { text: prompt ?? "Tolong buatkan transkrip dari rekaman berikut", type: "text"},
+                { inlineData: {data: base64Audio, mimeType: req.file.mimetype}}
+            ],
+        });
+        res.status(200).json({result: response.text});
+
+    } catch (error) {
+        console.log(error)
+        res.status(500).json({message: error.message}); 
+    }
+})
+
 const PORT = 3000;
 
 app.listen(PORT, () => console.log('Server ready on http://localhost:${PORT}'));
