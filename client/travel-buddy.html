@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Travel Buddy - Your #1 South East Asia travel consultant. Personalized itineraries, local delights, and 24/7 AI-powered travel consultation." />
+  <meta name="keywords" content="travel buddy, southeast asia travel, bali trip, phuket vacation, vietnam tour, travel consultant jakarta" />
+  <meta name="author" content="Travel Buddy" />
+  <title>Travel Buddy - South East Asia Travel Consultant & AI Guide</title>
+
+  <!-- Google Fonts & Font Awesome 6 Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="travel-buddy.css" />
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" id="nav-brand">
+        <div class="logo-icon">
+          <i class="fa-solid fa-compass"></i>
+        </div>
+        <span class="brand-name">Travel Buddy</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#places" class="nav-link">Places</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#location" class="nav-link">Location</a></li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <a href="#chat" class="btn btn-chat-launch" id="nav-chat-btn">
+          <i class="fa-solid fa-robot"></i>
+          <span>Ask Buddy AI</span>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       2. HERO SECTION
+       ========================================================================= -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left: Text & Search Widget -->
+        <div class="hero-content">
+          <div class="badge-tag">
+            <i class="fa-solid fa-sparkles"></i>
+            <span>#1 South East Asia Travel Consultant</span>
+          </div>
+          <h1>
+            Discover South East Asia with Your Ultimate <span class="hero-highlight">Travel Buddy</span>
+          </h1>
+          <p class="hero-description">
+            Experience bespoke itineraries, handpicked boutique stays, and authentic local culinary wonders. Supported 24/7 by Buddy, your smart AI travel companion.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#places" class="btn btn-primary" id="hero-explore-btn">
+              <span>Explore Destinations</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="btn btn-glass" id="hero-chat-btn">
+              <i class="fa-solid fa-comments"></i>
+              <span>Consult with Buddy AI</span>
+            </button>
+          </div>
+
+          <!-- Polymorphic Quick Trip Planner Box -->
+          <div class="poly-card hero-search-box">
+            <div class="search-title">
+              <i class="fa-solid fa-route"></i>
+              <span>Quick Trip Consultation</span>
+            </div>
+            <form id="quick-search-form">
+              <div class="search-form-grid">
+                <div class="search-field">
+                  <label for="search-destination">Destination</label>
+                  <select id="search-destination">
+                    <option value="Bali, Indonesia">Bali, Indonesia 🌴</option>
+                    <option value="Phuket & Phi Phi, Thailand">Phuket, Thailand 🏝️</option>
+                    <option value="Ha Long Bay & Hanoi, Vietnam">Ha Long Bay, Vietnam 🛶</option>
+                    <option value="Boracay & Palawan, Philippines">Boracay, Philippines 🌊</option>
+                    <option value="Singapore & Sentosa">Singapore 🏙️</option>
+                    <option value="Siem Reap & Angkor, Cambodia">Siem Reap, Cambodia 🛕</option>
+                  </select>
+                </div>
+                <div class="search-field">
+                  <label for="search-type">Trip Style</label>
+                  <select id="search-type">
+                    <option value="Beach & Relaxation">Beach & Relaxation 🏖️</option>
+                    <option value="Culinary & Food Tour">Culinary & Local Delights 🍲</option>
+                    <option value="Culture & Heritage">Culture & Temples 🛕</option>
+                    <option value="Adventure & Nature">Adventure & Trekking 🧗</option>
+                  </select>
+                </div>
+                <div class="search-field">
+                  <button type="submit" class="btn btn-primary" style="width: 100%; height: 42px;">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Plan
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Right: Visual Cards & Floating Badges -->
+        <div class="hero-visual-wrapper">
+          
+          <!-- Top Floating Badge -->
+          <div class="floating-badge badge-top-left">
+            <div class="badge-icon-box green">
+              <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div>
+              <div class="badge-text-title">Local Delights</div>
+              <div class="badge-text-sub">Authentic ASEAN flavors</div>
+            </div>
+          </div>
+
+          <!-- Main Hero Image Card -->
+          <div class="hero-main-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Beautiful South East Asia Travel Destination" />
+            <div class="hero-card-overlay">
+              <h4>Bali & Tropical Wonders</h4>
+              <p><i class="fa-solid fa-location-dot"></i> Indonesia • Southeast Asia Specialist</p>
+            </div>
+          </div>
+
+          <!-- Bottom Floating Badge -->
+          <div class="floating-badge badge-bottom-right">
+            <div class="badge-icon-box blue">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <div>
+              <div class="badge-text-title">24/7 AI Buddy</div>
+              <div class="badge-text-sub">Instant smart guidance</div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Hero Statistics Bar -->
+      <div class="poly-card hero-stats-bar">
+        <div class="stat-item">
+          <div class="stat-num">50k+</div>
+          <div class="stat-label">Happy Travelers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">120+</div>
+          <div class="stat-label">ASEAN Destinations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">4.9★</div>
+          <div class="stat-label">Customer Satisfaction</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">24/7</div>
+          <div class="stat-label">Buddy AI Assistance</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. ABOUT SECTION
+       ========================================================================= -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        
+        <!-- Left: Image Composition -->
+        <div class="about-images-poly">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Travel Buddy Team and Explorers" class="about-img-main" />
+          
+          <div class="poly-card about-card-badge">
+            <h5><i class="fa-solid fa-shield-halved"></i> Certified Agency</h5>
+            <p>Officially based in South Jakarta with direct local partners across SE Asia.</p>
+          </div>
+        </div>
+
+        <!-- Right: Content & Features -->
+        <div class="about-content">
+          <div class="badge-tag green">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About Travel Buddy</span>
+          </div>
+          <h2>Your Cheerful Travel Partner for Unforgettable Memories</h2>
+          <p class="about-lead">
+            Headquartered at TB Simatupang, South Jakarta, Travel Buddy is dedicated to delivering joyful, seamless, and deeply immersive travel adventures across South East Asia.
+          </p>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">
+            We believe that travel is not just about visiting places—it's about tasting legendary local cuisines, connecting with friendly communities, and feeling completely stress-free with our personal AI and human consultants.
+          </p>
+
+          <!-- 4 Polymorphic Value Boxes -->
+          <div class="features-poly-grid">
+            <div class="poly-card feature-poly-box">
+              <div class="feature-icon-circle">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <h4>Local Expertise</h4>
+              <p>Hand-curated itineraries with hidden gems and authentic culinary spots.</p>
+            </div>
+
+            <div class="poly-card feature-poly-box">
+              <div class="feature-icon-circle">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h4>Buddy AI 24/7</h4>
+              <p>Instant answers, custom itineraries, and budget estimations anytime.</p>
+            </div>
+
+            <div class="poly-card feature-poly-box">
+              <div class="feature-icon-circle">
+                <i class="fa-solid fa-tags"></i>
+              </div>
+              <h4>Best Price Guarantee</h4>
+              <p>Direct partnerships with top airlines and boutique resort villas.</p>
+            </div>
+
+            <div class="poly-card feature-poly-box">
+              <div class="feature-icon-circle">
+                <i class="fa-solid fa-heart-pulse"></i>
+              </div>
+              <h4>Zero Worry Travel</h4>
+              <p>Full-trip assistance, airport transfers, and flexible rescheduling.</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. PLACES (DESTINATIONS) SECTION
+       ========================================================================= -->
+  <section class="places-section" id="places">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag">
+          <i class="fa-solid fa-plane-departure"></i>
+          <span>Popular Escapes</span>
+        </div>
+        <h2 class="section-title">Top South East Asia Destinations</h2>
+        <p class="section-subtitle">
+          Handcrafted holiday packages featuring rich cultural landmarks, breathtaking landscapes, and mouthwatering local delicacies.
+        </p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="tab-btn active" data-filter="all">All Places</button>
+        <button class="tab-btn" data-filter="beach">Beaches & Islands</button>
+        <button class="tab-btn" data-filter="culture">Culture & Temples</button>
+        <button class="tab-btn" data-filter="nature">Nature & Adventure</button>
+        <button class="tab-btn" data-filter="city">City & Modern</button>
+      </div>
+
+      <!-- Places Grid -->
+      <div class="places-grid" id="places-grid">
+
+        <!-- Card 1: Bali -->
+        <div class="poly-card place-card" data-category="beach">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=700&q=80" alt="Bali Indonesia" />
+            <span class="place-tag">Best Seller</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Indonesia</div>
+            <h3 class="place-title">Bali & Nusa Penida Island</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Ayam Betutu & Sate Lilit</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 2.450.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Bali & Nusa Penida">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Phuket -->
+        <div class="poly-card place-card" data-category="beach">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=700&q=80" alt="Phuket Thailand" />
+            <span class="place-tag">Trending</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Thailand</div>
+            <h3 class="place-title">Phuket & Phi Phi Islands</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Tom Yum Goong & Mango Sticky Rice</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 3.800.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Phuket & Phi Phi Thailand">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Ha Long Bay -->
+        <div class="poly-card place-card" data-category="nature">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=700&q=80" alt="Ha Long Bay Vietnam" />
+            <span class="place-tag">Scenic Cruise</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Vietnam</div>
+            <h3 class="place-title">Ha Long Bay & Hanoi Old Quarter</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Authentic Pho Bo & Egg Coffee</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 3.200.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Ha Long Bay & Hanoi Vietnam">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Boracay -->
+        <div class="poly-card place-card" data-category="beach">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=700&q=80" alt="Boracay Philippines" />
+            <span class="place-tag">White Sands</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Philippines</div>
+            <h3 class="place-title">Boracay Island & Sunset Sailing</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Halo-Halo & Fresh Seafood Sinigang</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 3.650.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Boracay Island Philippines">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Singapore -->
+        <div class="poly-card place-card" data-category="city">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=700&q=80" alt="Singapore Marina Bay" />
+            <span class="place-tag">Urban Garden</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.9</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Singapore</div>
+            <h3 class="place-title">Marina Bay & Gardens by the Bay</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Hainanese Chicken Rice & Chili Crab</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 4.100.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Singapore & Sentosa">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Siem Reap -->
+        <div class="poly-card place-card" data-category="culture">
+          <div class="place-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=700&q=80" alt="Siem Reap Angkor Wat Cambodia" />
+            <span class="place-tag">World Heritage</span>
+            <span class="place-rating"><i class="fa-solid fa-star"></i> 4.8</span>
+          </div>
+          <div class="place-body">
+            <div class="place-country">Cambodia</div>
+            <h3 class="place-title">Angkor Wat & Siem Reap Temples</h3>
+            <div class="place-delight">
+              <i class="fa-solid fa-bowl-rice"></i>
+              <span><strong>Local Delight:</strong> Fish Amok & Khmer Curry</span>
+            </div>
+            <div class="place-footer">
+              <div class="place-price-box">
+                <span class="price-sub">Starting from</span>
+                <span class="price-val">IDR 2.900.000</span>
+              </div>
+              <button class="btn btn-primary btn-book-sm" data-place="Siem Reap & Angkor Wat Cambodia">
+                <span>Ask Buddy</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align: center; margin-top: 40px;">
+        <a href="https://travelbuddies.co.id/" target="_blank" class="btn btn-glass">
+          <span>View All 100+ Packages at travelbuddies.co.id</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. SERVICES SECTION
+       ========================================================================= -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag green">
+          <i class="fa-solid fa-cubes"></i>
+          <span>What We Offer</span>
+        </div>
+        <h2 class="section-title">End-to-End Travel Services</h2>
+        <p class="section-subtitle">
+          From AI-driven planning to luxury villa reservations and local culinary trails, we take care of every single step.
+        </p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-plane"></i>
+          </div>
+          <h3>Flight & Hotel Booking</h3>
+          <p>
+            Instant direct reservations with top regional airlines and luxury boutique stays with exclusive Travel Buddy corporate rates.
+          </p>
+          <a href="https://travelbuddies.co.id/" target="_blank" class="service-link">
+            <span>Book Online</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3>24/7 AI Travel Buddy</h3>
+          <p>
+            Powered by Gemini AI, Buddy provides dynamic travel itineraries, real-time tips, translation, and customized recommendations.
+          </p>
+          <a href="#chat" class="service-link" onclick="document.getElementById('nav-chat-btn').click(); return false;">
+            <span>Try Buddy Now</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <h3>Curated Culinary Trails</h3>
+          <p>
+            Dive deep into local food culture with private food tasting journeys guided by passionate native street-food connoisseurs.
+          </p>
+          <a href="#places" class="service-link">
+            <span>Explore Delights</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-map"></i>
+          </div>
+          <h3>Custom Itinerary Design</h3>
+          <p>
+            Whether it's a romantic honeymoon, a family holiday, or a solo backpacking trip, our travel consultants build your dream schedule.
+          </p>
+          <a href="#location" class="service-link">
+            <span>Request Itinerary</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-van-shuttle"></i>
+          </div>
+          <h3>Private VIP Transfers</h3>
+          <p>
+            Safe, punctual, and air-conditioned airport transfers, private drivers, and fast boat charters across ASEAN destinations.
+          </p>
+          <a href="https://travelbuddies.co.id/" target="_blank" class="service-link">
+            <span>Learn More</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="poly-card service-card">
+          <div class="service-icon-wrap">
+            <i class="fa-solid fa-passport"></i>
+          </div>
+          <h3>Visa & Travel Protection</h3>
+          <p>
+            Complete travel insurance packages and comprehensive e-visa assistance for all international travelers.
+          </p>
+          <a href="https://travelbuddies.co.id/" target="_blank" class="service-link">
+            <span>Get Protected</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. FAQ SECTION
+       ========================================================================= -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag">
+          <i class="fa-solid fa-circle-question"></i>
+          <span>Got Questions?</span>
+        </div>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">
+          Everything you need to know about planning, booking, and traveling with Travel Buddy.
+        </p>
+      </div>
+
+      <div class="faq-container">
+        
+        <div class="poly-card faq-item active">
+          <div class="faq-question">
+            <span>How does the AI Travel Buddy consultant work?</span>
+            <div class="faq-toggle-icon"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-answer">
+            Buddy is our proprietary AI travel consultant powered by Gemini AI. Buddy remembers your entire conversation context, asks about your preferences, recommends authentic local food delights, and builds personalized daily itineraries instantly in your preferred language!
+          </div>
+        </div>
+
+        <div class="poly-card faq-item">
+          <div class="faq-question">
+            <span>Can I customize my South East Asia itinerary after booking?</span>
+            <div class="faq-toggle-icon"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-answer">
+            Yes, absolutely! All our tour packages are flexible. You can adjust sightseeing schedules, add extra days, upgrade hotels, or swap activities by chatting with our Jakarta team or requesting modifications through travelbuddies.co.id.
+          </div>
+        </div>
+
+        <div class="poly-card faq-item">
+          <div class="faq-question">
+            <span>What is the booking and cancellation policy?</span>
+            <div class="faq-toggle-icon"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-answer">
+            We offer 100% refundable deposits up to 7 days before departure for most packages, and flexible date rescheduling options so you can plan with peace of mind.
+          </div>
+        </div>
+
+        <div class="poly-card faq-item">
+          <div class="faq-question">
+            <span>Are local food tastings and culinary stops included?</span>
+            <div class="faq-toggle-icon"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-answer">
+            Yes! One of Travel Buddy's core promises is to treat every traveler to authentic local delights (like Bali's Ayam Betutu, Bangkok's Mango Sticky Rice, and Hanoi's Pho Bo) curated by local culinary guides.
+          </div>
+        </div>
+
+        <div class="poly-card faq-item">
+          <div class="faq-question">
+            <span>Where is Travel Buddy headquartered and how can I visit?</span>
+            <div class="faq-toggle-icon"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="faq-answer">
+            Our head office is located at Jl. TB Simatupang No.Kav. 89G, Kebagusan, Pasar Minggu, South Jakarta. You can visit us Monday to Sunday from 08:00 to 21:00 WIB, or call our direct line at (021) 27878889.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. LOCATION & CONTACT SECTION
+       ========================================================================= -->
+  <section class="location-section" id="location">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge-tag green">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Visit Our Office</span>
+        </div>
+        <h2 class="section-title">Headquarters & Direct Contact</h2>
+        <p class="section-subtitle">
+          Drop by our South Jakarta head office or get in touch for custom group & corporate travel packages.
+        </p>
+      </div>
+
+      <div class="location-grid">
+        
+        <!-- Contact Information Card -->
+        <div class="poly-card location-info-card">
+          <h3>
+            <i class="fa-solid fa-building"></i>
+            <span>Travel Buddy HQ</span>
+          </h3>
+
+          <div class="contact-detail-list">
+            
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-map-pin"></i>
+              </div>
+              <div class="contact-text-wrap">
+                <h5>Office Address</h5>
+                <p>Jl. TB Simatupang No.Kav. 89G, RT.10/RW.2, Kebagusan, Ps. Minggu, Kota Jakarta Selatan, DKI Jakarta 12520</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div class="contact-text-wrap">
+                <h5>Phone Contact</h5>
+                <p><a href="tel:02127878889">(021) 27878889</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-globe"></i>
+              </div>
+              <div class="contact-text-wrap">
+                <h5>Official Booking Website</h5>
+                <p><a href="https://travelbuddies.co.id/" target="_blank">https://travelbuddies.co.id/</a></p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="contact-text-wrap">
+                <h5>Consultation Hours</h5>
+                <p>Mon - Sun: 08.00 - 21.00 WIB (AI Buddy active 24/7)</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Quick Consultation Request -->
+          <form id="contact-quick-form" style="display: flex; flex-direction: column; gap: 10px;">
+            <input type="text" placeholder="Your Name or WhatsApp Number" style="padding: 10px 14px; border-radius: var(--radius-md); border: 1px solid rgba(14, 165, 233, 0.3); background: rgba(255,255,255,0.9); outline: none;" required />
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              <i class="fa-solid fa-paper-plane"></i> Request Direct Callback
+            </button>
+          </form>
+        </div>
+
+        <!-- Interactive Map Display -->
+        <div class="poly-card map-poly-card">
+          <!-- OpenStreetMap Embed of TB Simatupang Jakarta HQ -->
+          <iframe 
+            class="map-inner"
+            title="Travel Buddy Jakarta HQ Location Map"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=106.8200%2C-6.3050%2C106.8450%2C-6.2850&amp;layer=mapnik&amp;marker=-6.2955%2C106.8325"
+            loading="lazy">
+          </iframe>
+          <div class="map-floating-tag">
+            <div>
+              <strong style="color: var(--text-main); font-size: 0.95rem;">Travel Buddy HQ Jakarta</strong>
+              <div style="font-size: 0.8rem; color: var(--text-muted);">Jl. TB Simatupang No.Kav. 89G, Kebagusan</div>
+            </div>
+            <a href="https://maps.google.com/?q=Jl.+TB+Simatupang+No.Kav.+89G+Kebagusan+Jakarta+Selatan" target="_blank" class="btn btn-primary btn-book-sm">
+              <i class="fa-solid fa-diamond-turn-right"></i> Navigate
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       8. FOOTER
+       ========================================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" style="color: white; margin-bottom: 14px; display: inline-flex;">
+            <div class="logo-icon">
+              <i class="fa-solid fa-compass"></i>
+            </div>
+            <span class="brand-name" style="background: linear-gradient(135deg, #38bdf8 0%, #34d399 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Travel Buddy</span>
+          </a>
+          <p>
+            Your cheerful and smart travel consultant specializing in South East Asia. Making unforgettable memories with local delights and seamless journeys.
+          </p>
+          <div style="display: flex; gap: 12px; font-size: 1.2rem; color: #38bdf8;">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#places">Destinations</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#location">Office Location</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Popular Trips</h4>
+          <ul class="footer-links">
+            <li><a href="#places">Bali Island Tour</a></li>
+            <li><a href="#places">Phuket Island Hopping</a></li>
+            <li><a href="#places">Ha Long Bay Cruise</a></li>
+            <li><a href="#places">Singapore City Escape</a></li>
+            <li><a href="#places">Angkor Wat Heritage</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter">
+          <h4>Stay Updated</h4>
+          <p>Get exclusive flash sales, secret local food guides, and promo codes directly to your inbox.</p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-primary">Join</button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Travel Buddy. All rights reserved. Jl. TB Simatupang No.Kav. 89G, Jakarta Selatan.</div>
+        <div>
+          Official Booking Portal: <a href="https://travelbuddies.co.id/" target="_blank" style="color: var(--primary-green-light); font-weight: 600;">travelbuddies.co.id</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       9. FLOATING & INTERACTIVE AI CHATBOT (BUDDY AI)
+       ========================================================================= -->
+  <!-- Floating Launcher Button -->
+  <button class="chat-launcher-btn" id="chat-launcher" aria-label="Open AI Buddy Chatbot">
+    <i class="fa-solid fa-comments"></i>
+    <span>Chat with Buddy AI 🌴</span>
+  </button>
+
+  <!-- Glassmorphic Chat Modal Drawer -->
+  <div class="chat-modal-wrapper" id="chat-modal">
+    
+    <!-- Chat Header -->
+    <div class="chat-modal-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar">
+          🤖
+        </div>
+        <div class="chat-header-title">
+          <h4>Buddy (Travel Consultant)</h4>
+          <span><i class="fa-solid fa-circle" style="color: #4ade80; font-size: 0.6rem;"></i> Online • Travel Buddy</span>
+        </div>
+      </div>
+      <button class="chat-close-btn" id="chat-close" aria-label="Close Chat">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Message History Stream -->
+    <div class="chat-messages-container" id="chat-messages">
+      <div class="chat-msg bot">
+        Halo! 🌴 Perkenalkan, aku <strong>Buddy</strong>, konsultan perjalanan serumu dari <strong>Travel Buddy</strong>! 🎒✨<br><br>
+        Mau liburan ke mana di Asia Tenggara? Tanyakan rekomendasi destinasi, itinerary seru, atau kuliner lokal favoritmu di sini! ✈️🗺️
+        <div class="chat-suggestions">
+          <button type="button" class="chat-chip" data-prompt="Hai Buddy! Rekomendasi 3 hari liburan seru di Bali dan kuliner khasnya apa saja? 🌴">Bali 3 Hari 🌴</button>
+          <button type="button" class="chat-chip" data-prompt="Hai Buddy! Apa saja kuliner lokal wajib di Phuket Thailand? 🍲">Kuliner Phuket 🍲</button>
+          <button type="button" class="chat-chip" data-prompt="Hai Buddy! Berikan itinerary santai ke Ha Long Bay Vietnam 🛶">Ha Long Bay 🛶</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Input Form -->
+    <form class="chat-input-form" id="buddy-chat-form">
+      <input type="text" id="buddy-chat-input" placeholder="Tanya Buddy (contoh: Rekomendasi 3 hari di Bali)..." autocomplete="off" required />
+      <button type="submit" aria-label="Send Message">
+        <i class="fa-solid fa-paper-plane"></i>
+      </button>
+    </form>
+
+  </div>
+
+  <!-- JavaScript Interaction Script -->
+  <script src="travel-buddy.js"></script>
+</body>
+</html>
